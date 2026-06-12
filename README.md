@@ -1,4 +1,4 @@
-# Laboratorium 12 – Business Intelligence w Metabase
+# Laboratorium 12 - Business Intelligence w Metabase
 
 ## 1. Cel laboratorium
 
