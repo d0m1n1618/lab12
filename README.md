@@ -1,9 +1,5 @@
 # Laboratorium 12 – Business Intelligence w Metabase
 
-Projekt wykonany w ramach laboratorium z przedmiotu **Nowoczesne Technologie Przetwarzania Danych**.
-
-**Temat:** Business Intelligence – wizualizacja i analiza danych w narzędziu Metabase.
-
 ## 1. Cel laboratorium
 
 Celem ćwiczenia było praktyczne przejście przez cały proces Business Intelligence:
@@ -95,7 +91,7 @@ Generator utworzył plik:
 data/transactions.csv
 ```
 
-Zbiór zawiera **1500 transakcji** oraz następujące kolumny:
+Zbiór zawiera 1500 transakcji oraz następujące kolumny:
 
 - `transaction_id` – identyfikator transakcji,
 - `event_time` – czas transakcji,
@@ -176,7 +172,7 @@ W Metabase dodano połączenie do bazy PostgreSQL. Po synchronizacji widoczna by
 
 ### Podgląd opłaconych transakcji
 
-Pierwsze pytanie zostało utworzone w wizualnym kreatorze Metabase bez pisania SQL. Zastosowano filtr:
+Pierwsze pytanie zostało utworzone w wizualnym kreatorze Metabase. Zastosowano filtr:
 
 ```text
 status = paid
@@ -441,21 +437,4 @@ Grafana najlepiej sprawdza się w monitoringu systemów, infrastruktury, aplikac
 
 ## 15. Wnioski
 
-1. Metabase umożliwia szybkie przejście od danych zapisanych w bazie do interaktywnych analiz biznesowych.
-2. PostgreSQL dobrze sprawdził się jako prosta baza analityczna dla danych transakcyjnych.
-3. Wykresy i KPI pozwoliły łatwo zidentyfikować najważniejsze informacje bez analizowania surowych rekordów.
-4. Największy przychód wygenerowała kategoria `electronics`, mimo że liczba transakcji była zbliżona do pozostałych kategorii.
-5. Filtry kategorii i zakresu dat umożliwiły interaktywną analizę wybranego fragmentu danych.
-6. Wykres liniowy pokazał zmienność sprzedaży w czasie i ułatwił identyfikację okresów zwiększonej aktywności.
-7. Dashboard jest bardziej użyteczny operacyjnie niż raport statyczny, ponieważ umożliwia użytkownikowi samodzielne filtrowanie i eksplorację danych.
-8. Laboratorium zrealizowało pełny proces BI: od wygenerowania danych, przez zapis w bazie, aż do wizualizacji, KPI i analizy biznesowej.
-
-## 16. Podsumowanie realizacji zadań
-
-- Zadanie 1 – przygotowano środowisko Docker z PostgreSQL i Metabase.
-- Zadanie 2 – wygenerowano i załadowano 1500 rekordów do tabeli `transactions`.
-- Zadanie 3 – utworzono pytania wizualne, agregacje oraz zapytanie SQL i dobrano odpowiednie wykresy.
-- Zadanie 4 – zbudowano dashboard z co najmniej czterema kartami oraz filtrami kategorii i zakresu dat.
-- Zadanie 5 – zdefiniowano KPI, przeprowadzono analizę biznesową, opisano sposób udostępniania oraz porównano Metabase z innymi narzędziami BI.
-
-Wszystkie wymagania laboratorium zostały zrealizowane.
+Metabase umożliwia szybkie przejście od danych zapisanych w bazie do interaktywnych analiz biznesowych. PostgreSQL dobrze sprawdził się jako prosta baza analityczna dla danych transakcyjnych. Wykresy i KPI pozwoliły łatwo zidentyfikować najważniejsze informacje bez analizowania surowych rekordów. Największy przychód wygenerowała kategoria electronics, mimo że liczba transakcji była zbliżona do pozostałych kategorii. Filtry kategorii i zakresu dat umożliwiły interaktywną analizę wybranego fragmentu danych. Wykres liniowy pokazał zmienność sprzedaży w czasie i ułatwił identyfikację okresów zwiększonej aktywności. Dashboard jest bardziej użyteczny operacyjnie niż raport statyczny, ponieważ umożliwia użytkownikowi samodzielne filtrowanie i eksplorację danych. Laboratorium zrealizowało pełny proces BI: od wygenerowania danych, przez zapis w bazie, aż do wizualizacji, KPI i analizy biznesowej. Wszystkie wymagania laboratorium zostały zrealizowane.
